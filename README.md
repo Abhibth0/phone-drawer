@@ -1,21 +1,57 @@
-<p align="center"><img src="docs/logo.svg" width="112" alt="Phone Drawer logo"></p>
+<p align="center"><img src="docs/banner.png" alt="Phone Drawer. Your Files. Your Space. A fast, private file manager for Android that works completely offline."></p>
 
-<h1 align="center">Phone Drawer</h1>
+<p align="center">
+  <a href="https://github.com/Abhibth0/phone-drawer/releases/latest"><img src="https://img.shields.io/badge/Version-1.0.0-1069DC?style=for-the-badge" alt="Version 1.0.0"></a>
+  <img src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 8.0 or newer">
+  <img src="https://img.shields.io/badge/Kotlin-2.3.21-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin 2.3.21">
+  <img src="https://img.shields.io/badge/Jetpack_Compose-Material_3-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-1B7CC4?style=for-the-badge" alt="MIT License"></a>
+</p>
 
-<p align="center"><b>Your Files. Your Space.</b><br>
-A fast, private file manager for Android that works completely offline.</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Internet_permission-none-2E7D32?style=flat-square" alt="No internet permission">
+  <img src="https://img.shields.io/badge/Ads-none-2E7D32?style=flat-square" alt="No ads">
+  <img src="https://img.shields.io/badge/Tracking-none-2E7D32?style=flat-square" alt="No tracking">
+  <img src="https://img.shields.io/badge/App_languages-English_%7C_Hindi-F57C00?style=flat-square" alt="App languages: English and Hindi">
+  <img src="https://img.shields.io/badge/APK_size-4.6_MB-546E7A?style=flat-square" alt="APK size 4.6 MB">
+</p>
+
+<p align="center">
+  <a href="https://github.com/Abhibth0/phone-drawer/releases/latest"><b>Download the app</b></a> ·
+  <a href="#how-to-use-it"><b>How to use it</b></a> ·
+  <a href="#technology"><b>Technology</b></a> ·
+  <a href="#architecture"><b>Architecture</b></a> ·
+  <a href="#build-it-yourself"><b>Build it yourself</b></a>
+</p>
 
 <p align="center">Created by <b>Abhishek Patel</b> · <a href="mailto:abhipatelbth0@gmail.com">abhipatelbth0@gmail.com</a></p>
 
 ---
 
-Phone Drawer lets you browse, organize, open, compress and protect the files on your phone. It is a native app written in Kotlin and Jetpack Compose.
+Phone Drawer lets you browse, organize, open, compress and protect the files on your phone. It is a native Android app, written entirely in Kotlin with Jetpack Compose.
 
-- **Private by design.** The app has no internet permission, so it cannot send your files anywhere. No ads, no accounts, no tracking.
-- **Careful with your data.** Files moved to another drive are compared with the original before the original is removed. Deleted files go to a Recycle Bin.
-- **Everything in one place.** Photos, videos, music, PDFs, text, code and archives open inside the app.
+| Private by design | Careful with your data | Everything in one place |
+| --- | --- | --- |
+| The app has no internet permission, so it cannot send your files anywhere. No ads, no accounts, no tracking. | Files moved to another drive are compared with the original before the original is removed. Deleted files go to a Recycle Bin. | Photos, videos, music, PDFs, text, code and archives open inside the app. |
 
-**Contents:** [Screenshots](#screenshots) · [Features](#features) · [Speed](#speed) · [Technology](#technology) · [Install](#install) · [How to use it](#how-to-use-it) · [Privacy](#privacy-and-security) · [Project status](#project-status) · [Development](#development) · [License](#license)
+<details>
+<summary><b>Table of contents</b></summary>
+
+- [Screenshots](#screenshots)
+- [Features](#features)
+- [Speed](#speed)
+- [Languages](#languages)
+- [Technology](#technology)
+- [Architecture](#architecture)
+- [Install](#install)
+- [How to use it](#how-to-use-it)
+- [Privacy and security](#privacy-and-security)
+- [Project status](#project-status)
+- [Development](#development)
+- [Contact](#contact)
+- [License](#license)
+
+</details>
 
 ## Screenshots
 
@@ -29,19 +65,21 @@ Phone Drawer lets you browse, organize, open, compress and protect the files on 
 
 ## Features
 
-**Browse and organize**
+### Browse and organize
+
 - Home with Quick Access categories and recent files
 - Folders with breadcrumbs, tabs, two panes, and list, grid, compact and detailed views
 - Your own color and symbol for each folder, plus favorites and tags
 - Batch rename with a live preview
 - Search by name, type, size and date, and inside text files
 
-**Copy, move and delete safely**
+### Copy, move and delete safely
+
 - A transfer queue with progress, pause, retry and conflict handling
 - Interrupted transfers can be retried and continue where possible
 - A Recycle Bin that keeps deleted files for 30 days by default
 
-**Open files**
+### Open files
 
 | Type | Support |
 | --- | --- |
@@ -52,13 +90,15 @@ Phone Drawer lets you browse, organize, open, compress and protect the files on 
 | ZIP, 7Z, TAR, GZ, BZ2, XZ | Open and extract; create ZIP, 7Z, TAR, TAR.GZ and GZ |
 | RAR | Extract only |
 
-**Clean up and protect**
+### Clean up and protect
+
 - Storage Analyzer, Clean Up, Duplicate Finder and Similar Photos
 - An encrypted Private Vault with a PIN or password and a recovery code
 - Automation rules that sort files for you, with a preview and undo
 - File tools: checksum, compare, split and merge, folder sync, hex viewer, APK details
 
-**Make it yours**
+### Make it yours
+
 - Light, Dark and AMOLED black themes and accent colors
 - English and Hindi
 
@@ -86,24 +126,62 @@ What makes it fast:
 - Nothing reads or writes files on the main thread.
 - R8 removes unused code, and a baseline profile lets Android compile the important parts early.
 
+## Languages
+
+**The app speaks** English and Hindi. It follows your phone's language, and you can choose another one under **Settings**.
+
+**The code is written in**
+
+| Language | Used for |
+| --- | --- |
+| Kotlin | All app code and tests, about 24,500 lines in 131 files, no Java |
+| Kotlin DSL | Gradle build files |
+| XML | Android manifest, texts in both languages, icons |
+| SQL | Database queries in Room |
+
 ## Technology
 
 | Area | Used |
 | --- | --- |
-| Language | Kotlin 2.3.21, coroutines and Flow |
-| User interface | Jetpack Compose, Material 3, Navigation Compose |
-| Architecture | MVVM with separate core, data, domain and feature packages |
-| Dependency injection | Hilt 2.61 |
-| Database and settings | Room 2.8.5, DataStore 1.3.0 |
-| Background work | WorkManager 2.12.0, foreground services |
-| Video and music | AndroidX Media3 1.11.2 (ExoPlayer) |
-| Images | Coil 3.4.0 |
-| Encryption | Google Tink 1.24.0 (AES-256-GCM), Android Keystore, AndroidX Biometric |
-| Archives | zip4j, Apache Commons Compress, XZ for Java, junrar |
-| Build | Gradle 9.6.0, Android Gradle Plugin 9.4.1, KSP, R8 |
-| Tests | JUnit 4, Truth, Turbine, Compose UI tests |
+| **Language** | Kotlin 2.3.21, coroutines 1.11.0 and Flow |
+| **User interface** | Jetpack Compose, Material 3, Navigation Compose 2.10.2 |
+| **Architecture** | MVVM with separate core, data, domain and feature packages |
+| **Dependency injection** | Hilt 2.61 |
+| **Database and settings** | Room 2.8.5, DataStore 1.3.0 |
+| **Background work** | WorkManager 2.12.0, foreground services |
+| **Video and music** | AndroidX Media3 1.11.2 (ExoPlayer) |
+| **Images** | Coil 3.4.0 |
+| **Encryption** | Google Tink 1.24.0 (AES-256-GCM), Android Keystore, AndroidX Biometric |
+| **Archives** | zip4j, Apache Commons Compress, XZ for Java, junrar |
+| **Build** | Gradle 9.6.0, Android Gradle Plugin 9.4.1, KSP, R8 |
+| **Tests** | JUnit 4, Truth, Turbine, Compose UI tests |
 
-The app runs on Android 8.0 (API 26) and newer and targets API 37. [ARCHITECTURE.md](ARCHITECTURE.md) explains how the parts fit together.
+The app runs on Android 8.0 (API 26) and newer and targets Android 17 (API 37).
+
+## Architecture
+
+Screens use repositories and rules, and those build on a shared core. The rules in `domain` contain no Android code, so they are tested on a normal computer.
+
+```mermaid
+flowchart TD
+    UI["features<br/>Compose screens and view models"] --> DATA["data<br/>Repositories: files, search, trash, vault, automation"]
+    UI --> DOMAIN["domain<br/>Rules: rename, cleanup, documents"]
+    DATA --> DOMAIN
+    DOMAIN --> CORE
+    DATA --> CORE["core<br/>Storage, transfer engine, archives, security, database"]
+    CORE --> PHONE[("Files on the phone")]
+```
+
+**How a file is moved to another drive.** The original is deleted only at the very end, after the copy has been checked.
+
+```mermaid
+flowchart LR
+    A["Check free space"] --> B["Copy to a hidden<br/>temporary file"] --> C{"Checksums<br/>match?"}
+    C -- Yes --> D["Rename into place"] --> E["Delete the original"]
+    C -- No --> F["Stop and keep<br/>the original"]
+```
+
+[ARCHITECTURE.md](ARCHITECTURE.md) has the details.
 
 ## Install
 
@@ -218,3 +296,5 @@ Phone Drawer was created by **Abhishek Patel**. Questions, ideas and bug reports
 Phone Drawer is released under the [MIT License](LICENSE). Copyright © 2026 Abhishek Patel.
 
 The libraries it uses keep their own licenses, listed in [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md). RAR support is based on UnRAR code, which may not be used to re-create the RAR compression algorithm.
+
+<p align="center"><img src="docs/logo.svg" width="56" alt=""><br><b>Your Files. Your Space.</b></p>
