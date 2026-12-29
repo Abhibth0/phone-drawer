@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <external-path name="shared" path="." />
+    <!-- SD cards and USB drives are mounted below /storage. -->
+    <root-path name="volumes" path="storage/" />
+    <cache-path name="shared_cache" path="shared/" />
+</paths>

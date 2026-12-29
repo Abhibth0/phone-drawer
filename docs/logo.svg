@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="22 26 64 58" role="img" aria-label="Phone Drawer">
+  <defs>
+    <linearGradient id="back" x1="0" y1="33" x2="0" y2="60" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6CCBF8"/><stop offset="1" stop-color="#3FA9E8"/></linearGradient>
+    <linearGradient id="front" x1="0" y1="47" x2="0" y2="77" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#8FDCFF"/><stop offset=".5" stop-color="#51B9F5"/><stop offset="1" stop-color="#2F97E0"/></linearGradient>
+  </defs>
+  <path fill="url(#back)" d="M32,33 H45.2 C46.6,33 47.9,33.6 48.8,34.6 L51,37 C51.9,38 53.2,38.6 54.6,38.6 H76 C78.8,38.6 81,40.8 81,43.6 V52 H27 V38 C27,35.2 29.2,33 32,33 Z"/>
+  <path fill="#fff" fill-opacity=".92" d="M34.5,41.5 H73.5 C74.9,41.5 76,42.6 76,44 V56 H32 V44 C32,42.6 33.1,41.5 34.5,41.5 Z"/>
+  <path fill="url(#front)" d="M30.6,47 H77.4 C79.9,47 81.7,49.2 81.2,51.6 L77.4,72.8 C77,75.2 74.9,77 72.4,77 H35.6 C33.1,77 31,75.2 30.6,72.8 L26.8,51.6 C26.3,49.2 28.1,47 30.6,47 Z"/>
+  <path fill="none" stroke="#fff" stroke-opacity=".6" stroke-width=".9" stroke-linecap="round" d="M31.4,48 H76.6"/>
+  <path fill="#1B7CC4" fill-opacity=".55" d="M46,60.6 H62 C63.8,60.6 65.2,62 65.2,63.8 C65.2,65.6 63.8,67 62,67 H46 C44.2,67 42.8,65.6 42.8,63.8 C42.8,62 44.2,60.6 46,60.6 Z"/>
+  <path fill="#fff" d="M46,59 H62 C63.8,59 65.2,60.4 65.2,62.2 C65.2,64 63.8,65.4 62,65.4 H46 C44.2,65.4 42.8,64 42.8,62.2 C42.8,60.4 44.2,59 46,59 Z"/>
+</svg>

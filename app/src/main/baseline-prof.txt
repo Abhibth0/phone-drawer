@@ -1,0 +1,15 @@
+# Compiled ahead of time at installation: everything the first screens need.
+HSPLcom/abhishek/phonedrawer/MainActivity;->**(**)**
+HSPLcom/abhishek/phonedrawer/PhoneDrawerApp;->**(**)**
+HSPLcom/abhishek/phonedrawer/navigation/**->**(**)**
+HSPLcom/abhishek/phonedrawer/core/common/**->**(**)**
+HSPLcom/abhishek/phonedrawer/core/datastore/**->**(**)**
+HSPLcom/abhishek/phonedrawer/core/designsystem/**->**(**)**
+HSPLcom/abhishek/phonedrawer/core/filesystem/**->**(**)**
+HSPLcom/abhishek/phonedrawer/data/files/**->**(**)**
+HSPLcom/abhishek/phonedrawer/data/media/**->**(**)**
+HSPLcom/abhishek/phonedrawer/features/common/**->**(**)**
+HSPLcom/abhishek/phonedrawer/features/home/**->**(**)**
+HSPLcom/abhishek/phonedrawer/features/folders/**->**(**)**
+Lcom/abhishek/phonedrawer/MainActivity;
+Lcom/abhishek/phonedrawer/PhoneDrawerApp;
