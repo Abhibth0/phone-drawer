@@ -107,7 +107,14 @@ The app runs on Android 8.0 (API 26) and newer and targets API 37. [ARCHITECTURE
 
 ## Install
 
-There is no ready-made download yet, so you build the app yourself.
+### Download the app
+
+1. Get `PhoneDrawer-1.0.0.apk` from the [latest release](https://github.com/Abhibth0/phone-drawer/releases/latest). It needs Android 8.0 or newer.
+2. Open it on your phone. If Android asks, allow your browser or file app to install apps.
+
+A version you built yourself has a different signing key and must be uninstalled first. That deletes its settings and the Private Vault, so make a vault backup before.
+
+### Build it yourself
 
 **You need**
 - [Android Studio](https://developer.android.com/studio) with SDK platform 37 and build tools 36
@@ -163,7 +170,7 @@ The full text is in [PRIVACY_POLICY.md](PRIVACY_POLICY.md).
 
 ## Project status
 
-Version 1.0.0. The app works, but it has not been published and has so far run on **one phone only**.
+Version 1.0.0, available under [Releases](https://github.com/Abhibth0/phone-drawer/releases). It is not on Google Play and has so far run on **one phone only**.
 
 | Check | Result on 30 December 2026 |
 | --- | --- |
